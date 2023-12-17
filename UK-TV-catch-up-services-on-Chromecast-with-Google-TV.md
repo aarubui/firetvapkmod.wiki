@@ -29,7 +29,7 @@ Service|Availability
 Sky Go|:x:
 [BT Sport](https://play.google.com/store/apps/details?id=com.bt.btsport)|:heavy_check_mark:
 [BBC Sounds](https://play.google.com/store/apps/details?id=uk.co.bbc.sounds)|:heavy_check_mark:
-NOW TV|:x:
+[NOW TV](https://play.google.com/store/apps/details?id=com.bskyb.nowtv.beta)|:heavy_check_mark:
 
 ## Comparison table (October 2020)
 
