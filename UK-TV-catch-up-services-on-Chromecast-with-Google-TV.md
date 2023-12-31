@@ -13,7 +13,7 @@ All4|:x:|:x:
 [UKTV Play](https://play.google.com/store/apps/details?id=uk.co.uktv.dave)|:heavy_check_mark:|:x:
 CBS Catchup|:x:|:x:
 [discovery+](https://play.google.com/store/apps/details?id=com.discovery.dplay)|:heavy_check_mark:|:heavy_check_mark:
-STV Player|:x:|:x:
+[STV Player](https://play.google.com/store/apps/details?id=tv.stv.android.player)|:heavy_check_mark:|:heavy_check_mark:
 Pop Player|:x:|:x:
 [Sky News](https://play.google.com/store/apps/details?id=com.sky.news.androidtv)|:heavy_check_mark:|:heavy_check_mark:
 
