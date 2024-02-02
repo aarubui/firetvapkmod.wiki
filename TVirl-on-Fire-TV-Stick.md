@@ -4,6 +4,10 @@
 
 Modded TVirl APK is available [here](https://forums.whirlpool.net.au/go?https%3A%2F%2Fmega.nz%2Ffolder%2FaFVUVLYT%23pNEFZi3Y6wmSyWIsavkqLw). Only approved apps can work with Live TV and TVirl is not one of them. So there are different versions of the APK, each being TVirl disguised as a different approved app. _TVirl_0.5.3.3_com.sling.apk_ is TVirl disguised as Sling TV, for example. Choose the version of an app you're not using. If you use Sling TV, _don't_ choose that version.
 
+Approved apps list is accessible from _Channel Guide > Menu > Add Channels_:
+
+![Approved apps list for United States region](https://i.imgur.com/nGRepIQ.png)
+
 # Initial app setup
 
 If you try to set up TVirl by opening the app, you'll get an error message saying "TV App is required".
