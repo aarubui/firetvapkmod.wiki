@@ -1,10 +1,20 @@
-**NOTE: If you don't have the _Live TV_ tile in your Fire TV Settings, you may need to change your Amazon account country/region (_Content & Devices > Preferences > Country/Region Settings_ on the Amazon website) to United States and factory reset your device.**
+# Account region
+
+If you don't have the _Live TV_ tile in your Fire TV Settings or nothing happens when you press the _Guide_ button on the remote, you may need to change your Amazon account country/region (_Content & Devices > Preferences > Country/Region Settings_ on the Amazon website). Examples of regions supporting Live TV are: United States, United Kingdom, India.
+
+After changing your region, try the following actions (multiple times if necessary) to get your device to accept the change:
+
+* _Settings > Account & Profile Settings > Sync Amazon Content_
+* Go to the profile selection screen and re-select your profile
+* _Settings > Applications > Manage Installed Applications > Appstore > Clear data_
+* Restart your device
+* Factory reset your device as a last resort
 
 # Install TVirl app
 
 Modded TVirl APK is available [here](https://forums.whirlpool.net.au/go?https%3A%2F%2Fmega.nz%2Ffolder%2FaFVUVLYT%23pNEFZi3Y6wmSyWIsavkqLw). Only approved apps can work with Live TV and TVirl is not one of them. So there are different versions of the APK, each being TVirl disguised as a different approved app. _TVirl_0.5.3.3_com.sling.apk_ is TVirl disguised as Sling TV, for example. Choose the version of an app you're not using. If you use Sling TV, _don't_ choose that version.
 
-Approved apps list is accessible from _Channel Guide > Menu > Add Channels_:
+Check the approved apps list for your account region at _Channel Guide > Menu > Add Channels_ and choose a version that is in the list.
 
 ![Approved apps list for United States region](https://i.imgur.com/nGRepIQ.png)
 
