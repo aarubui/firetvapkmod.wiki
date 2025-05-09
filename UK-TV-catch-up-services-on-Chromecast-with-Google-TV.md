@@ -8,7 +8,7 @@ Platform|On demand|Channel simulcast
 :---|:---|:---
 [BBC iPlayer](https://play.google.com/store/apps/details?id=bbc.iplayer.android)|:heavy_check_mark:|:heavy_check_mark:
 [ITVX](https://play.google.com/store/apps/details?id=air.ITVMobilePlayer)|:heavy_check_mark:|:heavy_check_mark:
-All4|:x:|:x:
+[Channel4](https://play.google.com/store/apps/details?id=com.channel4.ondemand)|:heavy_check_mark:|:x:
 [My5](https://play.google.com/store/apps/details?id=com.channel5.my5)|:heavy_check_mark:|:heavy_check_mark:
 [UKTV Play](https://play.google.com/store/apps/details?id=uk.co.uktv.dave)|:heavy_check_mark:|:x:
 CBS Catchup|:x:|:x:
