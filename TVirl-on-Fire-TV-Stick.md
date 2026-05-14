@@ -7,6 +7,8 @@ After changing your region, try any of the following actions (multiple times if 
 * _Settings > Account & Profile Settings > Sync Amazon Content_
 * Go to the profile selection screen and re-select your profile
 * _Settings > Applications > Manage Installed Applications > Appstore > Clear data_
+* _Clear data_ for the Live TV system app (com.amazon.tv.livetv) if you know how
+* _Settings > Applications > Manage Installed Applications > Appstore > Clear data_
 * Restart your device
 * _Settings > Account & Profile Settings > Amazon Account > Deregister_, then re-register
 * Factory reset your device as a last resort
