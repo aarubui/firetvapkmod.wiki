@@ -1,8 +1,13 @@
 # Account region
 
-If you don't have the _Live TV_ tile ![Live TV tile](https://m.media-amazon.com/images/G/01/support_images/GUID-EB27C70E-541B-4321-A3F2-A8F3329C5CAE=3=en-US=Normal.svg) in your Fire TV _Settings_ ![Settings tab](https://m.media-amazon.com/images/G/01/support_images/GUID-27F226BE-42AF-4439-BB6E-785E60ED4BFC=3=en-US=Normal.svg) or nothing happens when you press the _Guide_ button ![Guide button](https://m.media-amazon.com/images/G/01/support_images/GUID-9AEAD3B3-E1A7-47AE-A40B-FB77DE86BC79=3=en-US=Normal.svg) on the remote, you may need to change your Amazon account country/region (_Content & Devices > Preferences > Country/Region Settings_ on the Amazon website). Regions supporting Live TV are: United States, United Kingdom, Canada, India, Japan, Germany, France, Spain, Italy, Belgium, Mexico, Netherlands, Poland, Sweden, Turkey.
+If you don't have the _Live TV_ tile ![Live TV tile](https://m.media-amazon.com/images/G/01/support_images/GUID-EB27C70E-541B-4321-A3F2-A8F3329C5CAE=3=en-US=Normal.svg) in your Fire TV _Settings_ ![Settings tab](https://m.media-amazon.com/images/G/01/support_images/GUID-27F226BE-42AF-4439-BB6E-785E60ED4BFC=3=en-US=Normal.svg) or nothing happens when you press the _Guide_ button ![Guide button](https://m.media-amazon.com/images/G/01/support_images/GUID-9AEAD3B3-E1A7-47AE-A40B-FB77DE86BC79=3=en-US=Normal.svg) on the remote, you're in a region which doesn't support Live TV. Regions supporting Live TV are: United States, United Kingdom, Canada, India, Japan, Germany, France, Spain, Italy, Belgium, Mexico, Netherlands, Poland, Sweden, Turkey. To use TVirl, you have the following two options:
 
-After changing your region, try any of the following actions (multiple times if necessary) to get your device to accept the change:
+## Option 1: Install the region-free apps
+
+When you install the TVirl app (below), choose one the region-free versions (check the _applist.txt_ file). The _Live TV_ tile should then appear but the Live tab on the home screen will not. The _Guide_ button on the remote will be the only way to use Live TV.
+
+## Option 2: Change account region
+Change your Amazon account country/region on _Amazon.com_ (_Content & Devices > Preferences > Country/Region Settings_). After changing your region, try any of the following actions (multiple times if necessary) to get your device to accept the change:
 
 * _Settings > Account & Profile Settings > Sync Amazon Content_
 * Go to the profile selection screen and re-select your profile
